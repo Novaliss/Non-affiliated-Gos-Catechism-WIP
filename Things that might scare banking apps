@@ -48,10 +48,10 @@ Data saver active
 Power saver active
 
 Vpn usage detected, or even having a Vpn app installed and enabled
-Vpn disabled but device not rebooted
 Vpn turned off but not disabled, and 'Block connections without Vpn' still active
-Adblocker detected or adblocker misconfigured
-Proxy usage
+Vpn disabled but device not rebooted
+Adblocker detected, adblocker misconfigured, or specific adblocker app unsupported
+Proxy usage, e.g. Torbrowser, TorVpn, or Orbot
 Private DNS enabled
 MAC address being ramdomised
 
