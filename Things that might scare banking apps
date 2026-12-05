@@ -55,7 +55,8 @@ Vpn usage detected, or even having a Vpn app installed and enabled
 Vpn turned off but not disabled, and 'Block connections without Vpn' still active
 Vpn disabled but device not rebooted
 Adblocker detected, adblocker misconfigured, or specific adblocker app unsupported
-Proxy usage, e.g. Torbrowser, TorVpn, or Orbot
+Proxy usage, e.g. Torbrowser, TorVpn, Orbot, or InViZiBlE
+Mullvad poisoning feature DAITA enabled,and/or 'multi-hop'
 Private DNS enabled
 MAC address being ramdomised
 
