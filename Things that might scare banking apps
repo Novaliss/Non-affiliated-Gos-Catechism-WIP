@@ -68,16 +68,6 @@ Too many opened apps
 Device storage too low
 Device too hot to launch another app
 
-Location not enabled, or fake location detected
-Location enabled but Network location not enabled
-Network location enabled but Location Services misconfigured
-App expecting geocoder being enabled
-Vpn out-of-country
-System time not per detected location
-System time out of sync
-Very short system uptime
-Non-standard system language
-App not intended for detected country
 Using a less common keyboard, launcher, contacts, 2Fa, or browser app
 Stock keyboard disabled
 Stock keyboard enabled but not selected
@@ -88,6 +78,18 @@ More than one profile running, or even having more than one profile
 App launched from secondary user or private space
 Secondary user not allowed SMS or PHONE permissions
 App not compatible with Work profile, or Work profile misconfigured
+
+
+Location not enabled, or fake location detected
+Location enabled but Network location not enabled
+Network location enabled but Location Services misconfigured
+App expecting geocoder being enabled
+Vpn out-of-country
+System time not per detected location
+System time out of sync
+Very short system uptime
+Non-standard system language
+App not intended for detected country
 
 
 App not initialized or registered completely
@@ -101,6 +103,7 @@ App launches a browser not updated
 App launches a browser with unsupported extensions installed
 App launches a browser with too many open tabs or pages
 App launches a browser without Autofill configured
+
 
 App expecting being assigned 'Default Wallet' role
 App expecting Sandboxed Google Play Services being assigned 'Default Wallet' role
