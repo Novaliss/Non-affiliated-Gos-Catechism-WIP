@@ -119,7 +119,7 @@ Settings > Accounts and backup > Manage accounts > Auto-sync personal data
 App expecting being selected in:
 Settings > Accounts and backup > Manage accounts > Add account
 
-App expecting a specific 2Fa-app to be installed and configured
+App expecting a specific 2Fa-app to be installed and configured, e.g. com.sixgroup.debixplus
 App expecting a specific companion app being installed
 App expecting a specific dongle or external proprietary hardware keypad
 App expecting a Digital-ID on the device
