@@ -60,7 +60,7 @@ Vpn turned off but not disabled, and 'Block connections without Vpn' still activ
 Vpn disabled but device not rebooted
 Adblocker detected, adblocker misconfigured, or specific adblocker app unsupported
 Proxy usage, e.g. Torbrowser, TorVpn, Orbot, or InViZiBlE
-Mullvad poisoning feature DAITA enabled,and/or 'multi-hop'
+Mullvad poisoning feature DAITA enabled, and/or 'multi-hop'
 Private DNS enabled
 MAC address being ramdomised
 
@@ -119,6 +119,7 @@ Settings > Accounts and backup > Manage accounts > Auto-sync personal data
 App expecting being selected in:
 Settings > Accounts and backup > Manage accounts > Add account
 
+
 App expecting a specific 2Fa-app to be installed and configured, e.g. com.sixgroup.debixplus
 App expecting a specific companion app being installed
 App expecting a specific dongle or external proprietary hardware keypad
@@ -133,7 +134,7 @@ App expecting an in-app age-verification procedure being performed
 App expecting the age-authentication app bmid.itsme installed and configured
 
 App expecting additional non-system Google app being installed and configured
-App expecting com.google.android.webview app being installed
+App expecting com.google.android.webview being installed
 Google Ads ID outdated, removed, or never generated on device, and app expecting it being present
 
 App outdated, or conversely, a recent app update broke functionality
@@ -159,8 +160,10 @@ OCR authentication timeout
 2fa-authentication timeout
 Timeouts caused by power, or data saving mode
 
+
+App-UI obscured by poor support for legacy 3-button navigation mode
+App-UI obscured by poor support for modern gesture navigation mode
 App-UI obscured by poor support for Expanded Dark Theme
-App-UI obscured by poor support for 3-button navigation mode
 
 
 Disposable, or newly generated email addresses used for signup process
@@ -189,8 +192,10 @@ App expecting a working logged in Google account
 Google account blacklisted by Google
 Google Play Protect found malware
 
-App installed by Huawei Appmarket but HMS Core is missing
-Huawei Appmarket and HMS Core installed but app expects a Huawei ID being registered
+App installed by Huawei AppGallery but HMS Core is missing
+Huawei AppGallery and HMS Core installed but app expects a Huawei ID being registered
+Huawei AppGallery used as installer but app expects Google Play Services enabled anyway
+
 
 App allowed checking for Play-API
 App disallowed checking for Play-API
