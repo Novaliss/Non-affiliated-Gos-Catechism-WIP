@@ -199,6 +199,8 @@ Google Play Protect found malware
 App installed by Huawei AppGallery but HMS Core is missing
 Huawei AppGallery and HMS Core installed but app expects a Huawei ID being registered
 Huawei AppGallery used as installer but app expects Google Play Services enabled anyway
+Huawei AppGallery used as installer and app expects Google Play Services disabled
+Huawei AppGallery used as installer and app expects Google Play Services not being installed
 
 
 App allowed checking for Play-API
