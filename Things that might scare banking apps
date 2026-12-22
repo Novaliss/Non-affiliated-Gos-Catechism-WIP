@@ -217,6 +217,7 @@ Sandboxed Google Play Services;
 Not installed, or not enabled.
 Not installed, or enabled, or configured in same profile as the app
 Sandboxed Google Play Services installed but Play Store uninstalled
+2FA security not enabled in Sandboxed Google Play
 Not allowed ICC authentication with device identifiers
 Not allowed unrestricted battery usage
 Not allowed background data usage
