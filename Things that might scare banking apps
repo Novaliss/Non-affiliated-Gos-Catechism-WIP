@@ -23,7 +23,10 @@ GrapheneOS not updated
 GrapheneOS system apps or services disabled or restricted
 Developer options enabled
 Developer options disabled without resetting related toggles
+Developer options disabled, related toggles reset, but no reboot since the change
 Adb, Shizuku, Dhizuku, SystemUI-tweaker, Magisk, or rooting detected, or even having such apps installed
+Adb, Shizuku, Dhizuku, SystemUI-tweaker, Magisk, or rooting previously detected on the device and it is still flagged unsafe
+
 Bootloader not relocked
 OEM-unlock option enabled
 
