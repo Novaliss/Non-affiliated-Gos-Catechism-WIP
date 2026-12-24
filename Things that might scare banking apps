@@ -134,7 +134,6 @@ Verification by physical passport capture attempted with an outdated or invalid 
 
 
 Google Age Play detecting a non-verified aged user and the app limits access for non-adults
-Google Age Play not yet propmpted for age-verification and defaults to not verified age verdict
 App expecting an in-app age-verification procedure being performed
 App expecting the age-authentication app bmid.itsme installed and configured
 
