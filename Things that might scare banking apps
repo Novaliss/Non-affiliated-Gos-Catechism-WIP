@@ -17,6 +17,7 @@ The ideal to strive for should be having as much exploit protections enabled as 
 
 https://ibb.co/MyHdhPkv (visitor canary picture)
 
+
 The current list of scare factors;
 
 GrapheneOS not updated
@@ -68,14 +69,17 @@ Private DNS enabled
 MAC address being ramdomised
 Cloud-phone detected
 
+
 Too many opened apps
 Device storage too low
 Device too hot to launch another app
+
 
 Using a less common keyboard, launcher, contacts, 2Fa, or browser app
 Stock keyboard disabled
 Stock keyboard enabled but not selected
 Stock keyboard selected but user installed keyboard not fully disabled
+
 
 Private space is active, or even having a private space
 More than one profile running, or even having more than one profile
