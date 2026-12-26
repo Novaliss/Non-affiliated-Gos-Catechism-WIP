@@ -176,6 +176,7 @@ Timeouts caused by power, or data saving mode
 App-UI obscured by poor support for legacy 3-button navigation mode
 App-UI obscured by poor support for modern gesture navigation mode
 App-UI obscured by poor support for Expanded Dark Theme
+App-UI obscured by poor support for desktop mode
 
 
 Disposable, or newly generated email addresses used for signup process
@@ -203,6 +204,7 @@ too many recent login attempts getting flagged as spamming behaviour
 App expecting a working logged in Google account
 Google account blacklisted by Google
 Google Play Protect found malware
+
 
 Huawei AppGallery used as installer but HMS Core is missing
 Huawei AppGallery and HMS Core installed but app expects a Huawei ID being registered
