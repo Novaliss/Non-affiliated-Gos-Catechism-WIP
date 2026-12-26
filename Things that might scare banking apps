@@ -112,7 +112,7 @@ App launches a browser not supported
 App accepts only Chrome browser
 App launches a browser not updated
 App launches a browser with unsupported extensions installed
-App launches a browser with too many open tabs or pages
+App launches a browser with too many open tabs, windows, or PWA:s
 App launches a browser without Autofill configured
 
 
