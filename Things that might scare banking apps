@@ -41,6 +41,7 @@ Screen sharing detected
 Overlay by other app, e.g. a weather widget
 Accessibility feature active
 
+
 Having no SIM
 Having multiple SIMs
 Having outdated SIM
@@ -51,6 +52,7 @@ Having SIM from carrier not supported by the app
 Using WLAN connection but app expects mobile network
 Hotspot in use
 
+
 No screenlock set, or lockscreen disabled
 Device locking method not supported by app e.g. fingerprint only
 NFC not enabled
@@ -58,6 +60,7 @@ Bluetooth not enabled
 Airplane mode active
 Data saver active
 Power saver active
+
 
 Vpn usage detected, or even having a Vpn app installed and enabled
 Vpn turned off but not disabled, and 'Block connections without Vpn' still active
