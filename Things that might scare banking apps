@@ -192,7 +192,10 @@ user to make a phone call to unlock the service
 Active logins on other devices, and only one permitted by the app
 Old device still registered as 'Trusted device', and app requires removing it to proceed
 
+
+2Fa authentication attempted using physical passkey e.g. Yubikey
 Incorrect login credentials entered
+
 
 
 App not installed from Sandboxed Google Play
