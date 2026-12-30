@@ -173,6 +173,7 @@ App, or parts of app constrained by Vpn
 
 
 App failing to receive OTP
+App depends on setting 'open by default' as 'open in browser', for the messaging app on the device
 App timing out when confirmation code arrives delayed, or is entered too late
 OCR authentication timeout
 2fa-authentication timeout
